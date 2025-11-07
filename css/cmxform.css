@@ -1,0 +1,114 @@
+/**********************************
+
+Name: cmxform Styles
+
+***********************************/
+form.cmxform {
+	width: 670px;
+	font-size: .5em;
+	color: #333;
+}
+
+form.cmxform legend {
+	padding: 0 2px;
+	font-weight: bold;
+	font-size:1.2em;
+	_margin: 0 -7px; /* IE Win */
+	padding-left: 0;
+}
+
+form.cmxform label {
+	display: inline-block;
+	line-height: 1.8;
+	vertical-align: top;
+	cursor: hand;
+	font-size: .8em;
+}
+
+form.cmxform legend, form.cmxform label {
+	color: #333;
+	width: 160px;
+}
+
+form.cmxform fieldset {
+	border: none;
+	width:850px;
+	border-top: 1px solid #C9DCA6;
+	--background: url(../images/cmxform-fieldset.gif) left bottom repeat-x;
+	background-color: #F8FDEF;
+	margin-bottom: 10px;
+}
+
+form.cmxform fieldset fieldset {
+	background: none;
+}
+
+form.cmxform fieldset p {
+	list-style: none;
+	padding: 5px;
+	margin: 0;
+}
+
+form.cmxform fieldset fieldset {
+	border: none;
+	margin: 3px 0 0;
+}
+
+form.cmxform fieldset p, form.cmxform fieldset fieldset {
+	padding: 5px 10px 7px;
+	--background: url(../images/cmxform-divider.gif) left bottom repeat-x;
+}
+
+form.cmxform fieldset fieldset legend {
+	padding: 0 0 5px;
+	font-weight: normal;
+}
+
+form.cmxform fieldset fieldset label {
+	margin-left: 103px;
+	display: block;
+	width: auto;
+}
+
+form.cmxform label { width: 180px; }
+form.cmxform input.submit {
+	margin-left: 103px;
+}
+form.cmxform label.error, label.error {
+	/* remove the next line when you have trouble in IE6 with labels in list */
+	color: red;
+	font-style: italic;
+		margin-left: 103px;
+	width: auto;
+}
+div.error { display: none; }
+input {border: 1px solid black; }
+select {border: 1px solid black; }
+textarea {border: 1px solid black; }
+input.checkbox { border: none }
+input:focus { border: 1px dotted black; }
+select:focus { border: 1px dotted black; }
+textarea:focus { border: 1px dotted black; }
+input.error { border: 1px dotted red; background: #C6E2FF }
+form.cmxform .gray * { color: gray; }
+
+.button {
+  padding: 15px 25px;
+  font-size: 24px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  color: #fff;
+  background-color: #04AA6D;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 9px #999;
+}
+
+.button:hover {background-color: #3e8e41}
+
+.button:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
